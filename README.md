@@ -146,14 +146,11 @@ assert!(m.join_ones(&elements).eq([&10, &101]));
 
 <br>
 
-[`BigEndian`]: https://docs.rs/bittle/latest/bittle/struct.BigEndian.html
-[`Copy`]: https://doc.rust-lang.org/std/marker/trait.Copy.html
 [`u32`]: https://doc.rust-lang.org/std/primitive.u32.html
+[`BigEndian`]: https://docs.rs/bittle/latest/bittle/struct.BigEndian.html
 [`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
-[see issue #2]: https://github.com/udoprog/bittle/pull/2
-
-[`Bits`]: https://docs.rs/bittle/0.7.0/bittle/trait.Bits.html
-[`BitsMut`]: https://docs.rs/bittle/0.7.0/bittle/trait.BitsMut.html
-[`BitsOwned`]: https://docs.rs/bittle/0.7.0/bittle/trait.BitsOwned.html
-[`set!`]: https://docs.rs/bittle/0.7.0/bittle/macro.set.html
-[`Bits::join_ones`]: https://docs.rs/bittle/0.7.0/bittle/trait.Bits.html#method.join_ones
+[`Bits`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html
+[`BitsMut`]: https://docs.rs/bittle/latest/bittle/trait.BitsMut.html
+[`BitsOwned`]: https://docs.rs/bittle/latest/bittle/trait.BitsOwned.html
+[`set!`]: https://docs.rs/bittle/latest/bittle/macro.set.html
+[`Bits::join_ones`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html#method.join_ones

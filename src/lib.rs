@@ -143,11 +143,6 @@
 //!
 //! <br>
 //!
-//! [`BigEndian`]: https://docs.rs/bittle/latest/bittle/struct.BigEndian.html
-//! [`Copy`]: https://doc.rust-lang.org/std/marker/trait.Copy.html
-//! [`u32`]: https://doc.rust-lang.org/std/primitive.u32.html
-//! [`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
-//! [see issue #2]: https://github.com/udoprog/bittle/pull/2
 
 #![deny(missing_docs)]
 #![deny(rustdoc::broken_intra_doc_links)]
