@@ -144,14 +144,7 @@
 //! <br>
 //!
 //! [`BigEndian`]: https://docs.rs/bittle/latest/bittle/struct.BigEndian.html
-//! [`Bits::join_ones`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html#method.join_ones
-//! [`Bits::test_bit_in`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html#method.test_bit_in
-//! [`Bits::test_bit_le`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html#method.test_bit_le
-//! [`Bits`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html
-//! [`BitsMut`]: https://docs.rs/bittle/latest/bittle/trait.BitsMut.html
-//! [`BitsOwned`]: https://docs.rs/bittle/latest/bittle/trait.BitsOwned.html
 //! [`Copy`]: https://doc.rust-lang.org/std/marker/trait.Copy.html
-//! [`set!`]: https://docs.rs/bittle/latest/bittle/macro.set.html
 //! [`u32`]: https://doc.rust-lang.org/std/primitive.u32.html
 //! [`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
 //! [see issue #2]: https://github.com/udoprog/bittle/pull/2
