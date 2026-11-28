@@ -16,7 +16,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! bittle = "0.7.0"
+//! bittle = "0.7.1"
 //! ```
 //!
 //! <br>
