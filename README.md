@@ -146,9 +146,9 @@ assert!(m.join_ones(&elements).eq([&10, &101]));
 
 <br>
 
-[`u32`]: https://doc.rust-lang.org/std/primitive.u32.html
+[`u32`]: https://doc.rust-lang.org/core/primitive.u32.html
 [`BigEndian`]: https://docs.rs/bittle/latest/bittle/struct.BigEndian.html
-[`u8`]: https://doc.rust-lang.org/std/primitive.u8.html
+[`u8`]: https://doc.rust-lang.org/core/primitive.u8.html
 [`Bits`]: https://docs.rs/bittle/latest/bittle/trait.Bits.html
 [`BitsMut`]: https://docs.rs/bittle/latest/bittle/trait.BitsMut.html
 [`BitsOwned`]: https://docs.rs/bittle/latest/bittle/trait.BitsOwned.html
